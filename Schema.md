@@ -17,3 +17,20 @@
 * index on `session_token`, `unique: true`
 * `has_many :games`
 * `has_many :reviews`
+
+## `games`
+
+| **column name** | **data type** | **details**               |
+|-----------------|---------------|---------------------------|
+| `id`            | bigint        | not null, primary key     |
+| `title`         | string        | not null, indexed, unique |
+| `price`         | float         | not null                  |
+| `genre`         | string        | not null                  |
+| `rating`        | integer       | not null, indexed         |
+| `details`       | text          | not null                  |
+| `created_at`    | datetime      | not null                  |
+| `updated_at`    | datetime      | not null                  |
+
+* index on `title`, `unique: true`
+* index on `rating`
+* `has_many :reviews`
