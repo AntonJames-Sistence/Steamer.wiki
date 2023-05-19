@@ -19,11 +19,11 @@ PlaySteamer is a clone of Steam, aiming to replicate the functionalities and fea
 * Once games are added to the cart, users can proceed to complete their purchase, making it a seamless process to acquire the desired games from the cart.
 * After making a purchase, users can access and view their newly acquired games on their individual page, tailored specifically to showcase their owned titles.
 
-## 5. Reviews and Rating
+## 5. Reviews and Rating (3 days)
 * Games on PlaySteam is accompanied by a rating, providing users with valuable insights and feedback.
 * Games on PlaySteam comes with a set of reviews, allowing users to access and read the feedback and opinions shared by other players.
 
-## 6. Search
+## 6. Search (2 days)
 * Users have the convenience of utilizing the search feature to easily find and discover games of their interest on the platform.
 
 ## 7. Production README (0.5-1 day)
