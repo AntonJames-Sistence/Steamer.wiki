@@ -1,7 +1,7 @@
 
-Welcome to the PlaySteamer wiki!
+Welcome to the Steamer wiki!
 
-# PlaySteamer Design Documents
+# Steamer Design Documents
 
-* [Feature List](https://github.com/AntonJames-Sistence/PlaySteamer/wiki/Feature-List#:~:text=Home-,Feature%20List,-Feature%20List)
-* [Schema](https://github.com/AntonJames-Sistence/PlaySteamer/wiki/Schema)
+* [Feature List](https://github.com/AntonJames-Sistence/Steamer/wiki/Feature-List#:~:text=Home-,Feature%20List,-Feature%20List)
+* [Schema](https://github.com/AntonJames-Sistence/Steamer/wiki/Schema)
