@@ -1,6 +1,6 @@
 # Feature List
 
-PlaySteamer is a clone of Steam, aiming to replicate the functionalities and features that have made Steam such a popular digital platform. Just like Steam, PlaySteamer offers a range of services including game purchasing and social networking capabilities. With PlaySteamer, users can explore a vast library of games, buy them and leave reviews to share their experiences with the games. 
+Steamer is a clone of Steam, aiming to replicate the functionalities and features that have made Steam such a popular digital platform. Just like Steam, Steamer offers a range of services including game purchasing and social networking capabilities. With Steamer, users can explore a vast library of games, buy them and leave reviews to share their experiences with the games. 
 
 ## 1. Hosting (?)
 
@@ -11,7 +11,7 @@ PlaySteamer is a clone of Steam, aiming to replicate the functionalities and fea
 
 ## 3. Home page and Games (2 days)
 * Home page presents an enticing array of games, enticingly displayed to capture the attention and interest of users.
-* Each game on PlaySteam has its own dedicated preview page, allowing users to explore and learn more about the game
+* Each game on Steamer has its own dedicated preview page, allowing users to explore and learn more about the game
 * Every user has their personalized game library showcase page, providing them with a unique space to view and manage their collection of games.
 
 ## 4. Game cart (2-3 days)
@@ -20,8 +20,8 @@ PlaySteamer is a clone of Steam, aiming to replicate the functionalities and fea
 * After making a purchase, users can access and view their newly acquired games on their individual page, tailored specifically to showcase their owned titles.
 
 ## 5. Reviews and Rating (3 days)
-* Games on PlaySteam is accompanied by a rating, providing users with valuable insights and feedback.
-* Games on PlaySteam comes with a set of reviews, allowing users to access and read the feedback and opinions shared by other players.
+* Games on Steamer is accompanied by a rating, providing users with valuable insights and feedback.
+* Games on Steamer comes with a set of reviews, allowing users to access and read the feedback and opinions shared by other players.
 
 ## 6. Search (2 days)
 * Users have the convenience of utilizing the search feature to easily find and discover games of their interest on the platform.
