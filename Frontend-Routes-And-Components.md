@@ -7,7 +7,7 @@
 
 ### `users`
 
-* `GET` `/api/users` - Returns the user information of displayed game review
+* `GET` `/api/users` - Gets the user information of displayed game review
 * `POST` `/api/users` - Sign up
 
 ### `session`
@@ -27,7 +27,7 @@
 
 ### `review`
 
-* `GET` `/api/reviews` - Gets 
+* `GET` `/api/reviews` - Gets all reviews
 * `GET` `/api/review/:id` - Gets specific review
 * `POST` `/api/review` - Creates a review
 * `PATCH` `/api/review/:id` - Edit a review
