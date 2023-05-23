@@ -40,34 +40,35 @@
         details: "Game of the Year - The Game Awards 2019 Best Action Game of 2019 - IGN Carve your own clever path to vengeance in the award 
                   winning adventure from developer FromSoftware, creators of Bloodborne and the Dark Souls series. Take Revenge. Restore Your 
                   Honor. Kill Ingeniously."
-        }
-      },
+      }
+    },
 
-      carts: {
-        1: {
-          userId: 4,
-          gameIds: [ 8, 10]
-        },
-        2: {
-          userId: 25,
-          gameIds: [ 1, 17]
-        }
+    carts: {
+      1: {
+        userId: 4,
+        gameIds: [ 8, 10]
       },
+      2: {
+        userId: 25,
+        gameIds: [ 1, 17]
+      }
+    },
 
-  reviews: {
-    11: {
+    reviews: {
+      11: {
         userId: 1,
         gameId: 9,
         rating: 3,
         comment: "Best game of all time!"
-    },
-    12: {
+      },
+      12: {
         userId: 25,
         gameId: 9,
         rating: 3,
-        comment: "Was a great experience a very long time ago. Been under the managment of some extremely poor marketing, been a dead game milked to death for the better half of a decade at this point."
-    }
-  },  
+        comment: "Was a great experience a very long time ago. Been under the managment of some extremely poor marketing, been a dead game 
+                 milked to death for the better half of a decade at this point."
+      }
+    },  
 
   ui: {
     modal: true/false
