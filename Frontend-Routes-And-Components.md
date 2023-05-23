@@ -16,3 +16,20 @@
 * `POST` `/api/session` - Log in
 * `DELETE` `/api/session` - Log out
 
+### `games`
+
+* `GET` `/api/games` - Gets list of all games
+* `GET` `/api/games/:id` - Returns specific game
+
+### `cart`
+
+* `GET` `/api/cart/:id` - Gets cart with related to current user games
+
+### `review`
+
+* `GET` `/api/reviews` - Gets 
+* `GET` `/api/review/:id` - Gets specific review
+* `POST` `/api/review` - Creates a review
+* `PATCH` `/api/review/:id` - Edit a review
+* `DELETE` `/api/review/:id` - Remove a review
+
