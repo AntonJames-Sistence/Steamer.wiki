@@ -43,16 +43,16 @@
         }
       },
 
-    carts: {
-      1: {
-        userId: 4,
-        gameIds: [ 8, 10]
+      carts: {
+        1: {
+          userId: 4,
+          gameIds: [ 8, 10]
+        },
+        2: {
+          userId: 25,
+          gameIds: [ 1, 17]
+        }
       },
-      2: {
-        userId: 25,
-        gameIds: [ 1, 17]
-      }
-    },
 
   reviews: {
     11: {
