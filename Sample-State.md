@@ -9,8 +9,7 @@
       5: {
         id: 5,
         username: "SnackAttack"
-      }
-      
+      } 
     },
 
     games: {
@@ -20,7 +19,9 @@
         price: 39.99,
         genre: "RPG",
         rating: 5,
-        details: "Darkest Dungeon II is a roguelike road trip of the damned. Form a party, equip your stagecoach, and set off across the decaying landscape on a last gasp quest to avert the apocalypse. The greatest dangers you face, however, may come from within..."
+        details: "Darkest Dungeon II is a roguelike road trip of the damned. Form a party, equip your stagecoach, and set off across the         
+                  decaying landscape on a last gasp quest to avert the apocalypse. The greatest dangers you face, however, may come from 
+                  within..."
       },
       9: {
         id: 9,
@@ -36,21 +37,22 @@
         price: 0,
         genre: "FreeToPlay",
         rating: 5,
-        details: "Game of the Year - The Game Awards 2019 Best Action Game of 2019 - IGN Carve your own clever path to vengeance in the award winning adventure from developer FromSoftware, creators of Bloodborne and the Dark Souls series. Take Revenge. Restore Your Honor. Kill Ingeniously."
-      }
-    },
-  },
+        details: "Game of the Year - The Game Awards 2019 Best Action Game of 2019 - IGN Carve your own clever path to vengeance in the award 
+                  winning adventure from developer FromSoftware, creators of Bloodborne and the Dark Souls series. Take Revenge. Restore Your 
+                  Honor. Kill Ingeniously."
+        }
+      },
 
-  carts: {
-    1: {
+    carts: {
+      1: {
         userId: 4,
         gameIds: [ 8, 10]
-    },
-    2: {
+      },
+      2: {
         userId: 25,
         gameIds: [ 1, 17]
-    }
-  },
+      }
+    },
 
   reviews: {
     11: {
