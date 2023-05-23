@@ -73,10 +73,12 @@
   ui: {
     modal: true/false
   },
+
   errors: {
     signIn: ["Missing Required Fields", "Username Taken", "Existing Email Address", "Invalid Email Address"],
     login: ["Incorrect username/password combination"]
   },
+
   session: { currentUserId: 007 }
 }
 ```
