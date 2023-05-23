@@ -71,9 +71,9 @@
     modal: true/false
   },
   errors: {
-    signIn: ["Missing Required Fields", "Username Taken", "Existing Email Address", "Invalid Email Address"]
+    signIn: ["Missing Required Fields", "Username Taken", "Existing Email Address", "Invalid Email Address"],
     login: ["Incorrect username/password combination"]
   },
-  session: { currentUserId: 15 }
+  session: { currentUserId: 007 }
 }
 ```
