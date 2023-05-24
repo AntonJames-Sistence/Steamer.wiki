@@ -7,3 +7,4 @@ Welcome to the Steamer wiki!
 * [Schema](https://github.com/AntonJames-Sistence/Steamer/wiki/Schema)
 * [Sample state](https://github.com/AntonJames-Sistence/Steamer/wiki/Sample-state)
 * [Backend Routes](https://github.com/AntonJames-Sistence/Steamer/wiki/Backend-Routes)
+* [Frontend Routes](https://github.com/AntonJames-Sistence/Steamer/wiki/Frontend-Routes)
