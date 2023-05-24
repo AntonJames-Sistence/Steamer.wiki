@@ -15,6 +15,7 @@
 * index on `username`, `unique: true`
 * index on `email`, `unique: true`
 * index on `session_token`, `unique: true`
+* `has_many games_in_cart` through `cart_items`
 * `has_many :games`
 * `has_many :reviews`
 
@@ -26,13 +27,11 @@
 | `title`         | string        | not null, indexed, unique |
 | `price`         | float         | not null                  |
 | `genre`         | string        | not null                  |
-| `rating`        | integer       | not null, indexed         |
 | `details`       | text          | not null                  |
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
 * index on `title`, `unique: true`
-* index on `rating`
 * `has_many :reviews`
 
 ## `cart`
@@ -58,7 +57,7 @@
 | `id`            | bigint        | not null, primary key          |
 | `user_id`       | string        | not null, foreign key, indexed |
 | `game_id`       | float         | not null, foreign key, indexed |
-| `rating`        | integer       | not null                       |
+| `recommended`   | boolean       | not null                       |
 | `comment`       | text          | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
@@ -69,7 +68,7 @@
 * `belongs_to :game`
 * `belongs_to :user`
 
-## `games_owned`
+## `games_library`
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
