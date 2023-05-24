@@ -11,6 +11,7 @@
      + `GameIndexItem`
 * `/carts/:cartId`
    + `CartShow`
+     + `CartItem`
 * `/reviews/new`
    + `ReviewForm`
 * `/reviews/:reviewId`
