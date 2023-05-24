@@ -28,8 +28,8 @@
 ### `review`
 
 * `GET` `/api/reviews` - Gets all reviews
-* `GET` `/api/review/:id` - Gets specific review
-* `POST` `/api/review` - Creates a review
-* `PATCH` `/api/review/:id` - Edit review
-* `DELETE` `/api/review/:id` - Removes a review
+* `GET` `/api/reviews/:id` - Gets specific review
+* `POST` `/api/reviews` - Creates a review
+* `PATCH` `/api/reviews/:id` - Edit review
+* `DELETE` `/api/reviews/:id` - Removes a review
 
