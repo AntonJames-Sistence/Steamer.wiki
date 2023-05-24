@@ -23,7 +23,7 @@
 
 ### `cart`
 
-* `GET` `/api/cart/:id` - Gets cart with related to current user games
+* `GET` `/api/carts/:id` - Gets cart with related to current user games
 
 ### `review`
 
