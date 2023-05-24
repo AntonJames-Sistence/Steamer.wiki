@@ -34,7 +34,7 @@
 * index on `title`, `unique: true`
 * `has_many :reviews`
 
-## `cart`
+## `carts`
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
@@ -50,7 +50,7 @@
 * `has_many :games`
 * `belongs_to :user`
 
-## `review`
+## `reviews`
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
