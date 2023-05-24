@@ -8,7 +8,9 @@
    + `SessionForm`
 * `/games`
    + `GameIndex`
-     + `GameIndexItem`
+* `/games/gameId`
+   + `GameIndexItem`
+     + `GameReviews`
 * `/carts/:cartId`
    + `CartShow`
      + `CartItem`
