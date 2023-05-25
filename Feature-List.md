@@ -2,7 +2,7 @@
 
 Steamer is a clone of Steam, aiming to replicate the functionalities and features that have made Steam such a popular digital platform. Just like Steam, Steamer offers a range of services including game purchasing and social networking capabilities. With Steamer, users can explore a vast library of games, buy them and leave reviews to share their experiences with the games. 
 
-## 1. Hosting (?)
+## 1. Hosting (.5 day)
 
 ## 2. New account creation, login, and guest/demo login (2-3 days)
 * Users can sign up, sign in, log out.
