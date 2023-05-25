@@ -46,7 +46,7 @@
 
 * `user_id` reference to `user`
 * `game_id` reference to `game`
-* index on `[:chirp_id, :user_id], unique: true`
+* index on `[:game_id, :user_id], unique: true`
 * `has_many :games`
 * `belongs_to :user`
 
@@ -64,7 +64,7 @@
 
 * `user_id` reference to `user`
 * `game_id` reference to `game`
-* index on `[:chirp_id, :user_id], unique: true`
+* index on `[:game_id, :user_id], unique: true`
 * `belongs_to :game`
 * `belongs_to :user`
 
@@ -80,4 +80,4 @@
 
 * `user_id` reference to `user`
 * `game_id` reference to `game`
-* index on `[:chirp_id, :user_id], unique: true`
+* index on `[:game_id, :user_id], unique: true`
